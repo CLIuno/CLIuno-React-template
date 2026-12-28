@@ -4,4 +4,4 @@ allowBuilds:
 # Security floors for transitive packages whose parents still pin a vulnerable range.
 overrides:
   # shadcn > ts-morph pins the previous major
-  minimatch: ^11.0.8
+  'minimatch@>=9': ^11.0.8
